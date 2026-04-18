@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="442707f1-99e6-450f-9404-51148d234a38" name="Changes" comment="" />
+    <list default="true" id="442707f1-99e6-450f-9404-51148d234a38" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -43,6 +45,7 @@
       <map>
         <entry key="com.intellij.reactbuddy.reactComponents" value="false" />
         <entry key="com.intellij.reactbuddy.reactInspector" value="false" />
+        <entry key="com.intellij.reactbuddy.storybook" value="false" />
       </map>
     </option>
   </component>
@@ -65,6 +68,8 @@
       <workItem from="1764714659414" duration="19000" />
       <workItem from="1776117680482" duration="11000" />
       <workItem from="1776117697487" duration="19000" />
+      <workItem from="1776118345684" duration="677000" />
+      <workItem from="1776544302085" duration="6000" />
     </task>
     <servers />
   </component>
